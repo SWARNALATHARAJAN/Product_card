@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Product preview card component</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    *{
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body{
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      gap: 10px;
+      background-color: #f3eae3;
+    }
+
+    .container{
+      width: 600px;
+      height: 455px;
+      display: flex;
+      flex-direction: row;
+      justify-content: center;
+      align-items: center;
+      background-color: white;
+      border-radius: 10px;
+    }
+
+    .container img{
+      width: 298px;
+      height: 455px;
+      border-radius: 10px 0 0 10px;
+    }
+
+    .card-content{
+      display: flex;
+      flex-direction: column;
+      gap: 25px;
+      padding: 30px;
+    }
+
+    .card-content span{
+      font-family: "Montserrat", sans-serif;
+      color: #6c7289ff;
+      letter-spacing: 5px;
+      font-size: 14px;
+      font-weight: 500;
+    }
+
+    .card-content h1{
+      font-family: "Fraunces", serif;
+      font-weight: 700;
+    }
+    
+    .card-content p{
+      font-family: "Montserrat", sans-serif;
+      color: #6c7289ff;
+      font-size: 14px;
+      font-weight: 500;
+      line-height: 20px;
+      letter-spacing: 1px;
+    }
+    
+    .price-tag{
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      gap: 20px;
+    }
+    
+    .offer-price{
+      color: #3c8067ff;
+      font-family: "Fraunces", serif;
+      font-weight: 700;
+    }
+
+    .original-price{
+      color: #6c7289ff;
+      text-decoration: line-through;
+    }
+
+    .card-content button{
+      width: 240px;
+      height: 45px;
+      background-color: #3c8067ff;
+      border: none;
+      border-radius: 7px;
+      color: white;
+      font-family: "Montserrat", sans-serif;
+      font-weight: 500;
+      letter-spacing: 1px;
+    }
+
+    .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <img src="./images/image-product-desktop.jpg" alt="Perfume desktop image">
+
+    <div class="card-content">
+      <span>PERFUME</span>
+      <h1>Gabrielle Essence Eau De Parfum</h1>
+      <p>A floral, solar and voluptuous interpretation composed by Olivier Polge,
+      Perfumer-Creator for the House of CHANEL.</p>
+
+      <div class="price-tag">
+        <h1 class="offer-price">$149.99</h1>
+        <b class="original-price">$169.99</b>
+      </div>
+
+      <button>Add to Cart</button>
+
+    </div>
+  </div>
+  
+  <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+    Coded by <a href="#">Swarna Latha Rajan</a>.
+  </div>
+</body>
+</html>
